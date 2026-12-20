@@ -1,0 +1,15 @@
+.gradle/
+build/
+out/
+.idea/
+*.iml
+*.ipr
+*.iws
+.settings/
+.classpath
+.project
+run/
+runs/
+run-data/
+.DS_Store
+Thumbs.db

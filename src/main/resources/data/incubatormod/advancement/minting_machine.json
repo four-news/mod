@@ -1,0 +1,21 @@
+{
+  "parent": "create:mechanical_crafting/particle_processing",
+  "display": {
+    "icon": { "id": "incubatormod:fake_gold_ingot" },
+    "title": { "translate": "advancements.incubatormod.minting_machine.title" },
+    "description": { "translate": "advancements.incubatormod.minting_machine.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true
+  },
+  "criteria": {
+    "has_fake_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["incubatormod:fake_gold_ingot"] }
+        ]
+      }
+    }
+  }
+}

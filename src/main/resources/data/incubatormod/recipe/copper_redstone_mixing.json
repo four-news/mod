@@ -1,0 +1,14 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    { "item": "minecraft:copper_ingot" },
+    { "type": "fluid_stack", "amount": 100, "id": "create:red_dye" }
+  ],
+  "results": [
+    { "item": "minecraft:redstone", "count": 4 },
+    { "item": "minecraft:redstone", "chance": 0.25 },
+    { "item": "minecraft:redstone", "count": 5, "chance": 0.01 },
+    { "item": "minecraft:redstone", "count": 30, "chance": 0.001 }
+  ]
+}

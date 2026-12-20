@@ -1,0 +1,5 @@
+{
+  "variants": {
+    "": { "model": "incubatormod:block/incubator" }
+  }
+}

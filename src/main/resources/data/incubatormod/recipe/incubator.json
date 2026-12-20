@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GEG",
+    "AWK"
+  ],
+  "key": {
+    "G": { "item": "minecraft:glass" },
+    "E": { "item": "minecraft:egg" },
+    "A": { "item": "create:andesite_casing" },
+    "W": { "item": "minecraft:wheat" },
+    "K": { "item": "minecraft:kelp" }
+  },
+  "result": {
+    "id": "incubatormod:incubator",
+    "count": 1
+  }
+}
