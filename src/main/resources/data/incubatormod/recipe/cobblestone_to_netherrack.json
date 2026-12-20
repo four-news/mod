@@ -2,7 +2,7 @@
   "type": "create:mixing",
   "ingredients": [
     { "item": "minecraft:cobblestone" },
-    { "type": "fluid_stack", "amount": 100, "id": "create:red_dye" }
+    { "type": "fluid_stack", "amount": 100, "id": "create_dragons_plus:red_dye" }
   ],
   "results": [
     { "item": "minecraft:netherrack" }
