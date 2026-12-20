@@ -27,6 +27,6 @@ description="Adds recipes and an incubator."
 [[dependencies.incubatormod]]
     modId="create_dragons_plus"
     type="required"
-    versionRange="[1.9.0,)"
+    versionRange="[1.0.0,)"
     ordering="AFTER"
     side="BOTH"

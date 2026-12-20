@@ -2,7 +2,7 @@
   "type": "create:mixing",
   "ingredients": [
     { "item": "minecraft:iron_ingot" },
-    { "type": "fluid_stack", "amount": 100, "id": "create_dragons_plus:yellow_dye" }
+    { "type": "fluid_stack", "amount": 100, "fluid": "create_dragons_plus:yellow_dye" }
   ],
   "results": [
     { "item": "incubatormod:fake_gold_ingot" }

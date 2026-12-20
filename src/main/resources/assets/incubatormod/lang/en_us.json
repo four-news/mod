@@ -1,5 +1,6 @@
 {
   "item.incubatormod.fake_gold_ingot": "\"Gold Ingot\"",
+  "item.incubatormod.incubator": "\"Incubator\"",
   "block.incubatormod.incubator": "\"Incubator\"",
   "advancements.incubatormod.minting_machine.title": "Money Printer",
   "advancements.incubatormod.minting_machine.description": "Dye an ingot into a gold ingot"
