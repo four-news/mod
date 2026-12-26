@@ -3,7 +3,7 @@ loaderVersion="[4,)"
 license="MIT"
 [[mods]]
 modId="incubatormod"
-version="1.0.5"
+version="1.0.6"
 displayName="Incubator Mod"
 description="Adds the Incubator block (an infinite egg source for Create funnels), dye-based mixing recipes and a counterfeit gold ingot."
 [[dependencies.incubatormod]]

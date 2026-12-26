@@ -9,10 +9,12 @@
     "announce_to_chat": true
   },
   "criteria": {
-    "smelted_gold": {
-      "trigger": "minecraft:item_smelted",
+    "has_fake_gold_ingot": {
+      "trigger": "minecraft:inventory_changed",
       "conditions": {
-        "item": { "items": ["minecraft:gold_ingot"] }
+        "items": [
+          { "items": ["incubatormod:fake_gold_ingot"] }
+        ]
       }
     }
   }
