@@ -2,7 +2,7 @@ plugins {
     id 'java-library'
     id 'net.neoforged.moddev' version '2.0.144'
 }
-version = '1.0.4'
+version = '1.0.5'
 group = 'com.leo.incubatormod'
 base { archivesName = 'incubatormod' }
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
